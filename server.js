@@ -26,7 +26,7 @@ import {dirname} from 'path';
 import { fileURLToPath } from 'url';
 import path from 'path';
 
-// Cloudinary To  Store Image And Vidoe
+// Cloudinary To  Store Image And Video
 import cloudinary from 'cloudinary';
 
 // Security
